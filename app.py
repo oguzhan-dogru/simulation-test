@@ -16,5 +16,3 @@ def home():
         result = money
 
     return render_template("index.html", result=result)
-
-app.run(debug=True)
