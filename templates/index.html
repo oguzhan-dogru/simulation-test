@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Money Simulation</title>
+</head>
+<body>
+
+<h1>Money Simulation</h1>
+
+<form method="POST">
+    Starting Money:
+    <input type="number" name="money" value="100">
+    <button>Run Simulation</button>
+</form>
+
+{% if result %}
+<h2>Final Money: {{ result }}</h2>
+{% endif %}
+
+</body>
+</html>
